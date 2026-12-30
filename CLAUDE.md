@@ -4,7 +4,7 @@ Jason's personal reading site: a shelf of the books he has read, his short refle
 
 - Repo: `jdcyin/boundalready` (public; branch `main`, Pages serves the repo root)
 - Live: https://boundalready.com (domain on Cloudflare, DNS-only records to GitHub Pages, HTTPS enforced; `CNAME` file in the repo, so pull before pushing if GitHub edits it). The old https://jasonyin.com/boundalready/ redirects there.
-- Planned: email `jy@boundalready.com` forwarded to Gmail via Cloudflare Email Routing; forms via Formspree. Steps are in `README.md`.
+- Email and forms: both forms post to Formspree (`FORMSPREE_ID` in `js/app.js`), which delivers to `jy@boundalready.com`, forwarded to Gmail via Cloudflare Email Routing. Setup steps are in `README.md`.
 
 ## Files
 
