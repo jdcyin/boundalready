@@ -135,6 +135,11 @@ const SPINES = {
     { f:"'Josefin Sans'", fs:.3, mt:"10px", lines:[ { t:"COMO AGUA PARA CHOCOLATE", c:"#F3962A", wt:600, ls:".12em" }, { t:"LAURA ESQUIVEL", c:"#4A4A48", f:"'Jost'", ls:".16em" } ] },
     { svg:'<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#111"/><g transform="rotate(90 20 20)" fill="#fff" font-family="Archivo,sans-serif" text-anchor="middle"><text x="20" y="18" font-size="7" font-weight="700">L\'ESPAGNOL</text><text x="20" y="27" font-size="7">EN V.O.</text></g></svg>', size:.78, auto:1 },
     { svg:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#111"/><text x="10" y="14" transform="rotate(90 10 10)" fill="#fff" font-family="Archivo,sans-serif" font-size="11" font-weight="700" text-anchor="middle">B:</text></svg>', size:.36, mt:"6px" } ]},
+  // Tuttle's Library of Japanese Literature: green laid paper, hand-cut lettering in ochre and black
+  "the-wild-geese": { h:.82, bg:"linear-gradient(90deg,#64937A,#74A58A 35%,#6C9C82)", pad:"12px 0 10px", parts:[
+    { t:"Ogai", f:"'Skranji'", fs:.56, c:"#D9A04A" },
+    { t:"The Wild Geese", f:"'Skranji'", fs:.6, c:"#17191A", ls:".03em", auto:1 },
+    { t:"Tuttle", f:"'Skranji'", fs:.52, c:"#E3B45C", auto:1 } ]},
   "the-corrections": { h:.97, bg:"#121212", parts:[
     { f:"'Anton'", fs:.3, ls:".02em", lines:[ { t:"JONATHAN FRANZEN", c:"#FFFFFF" }, { t:"THE CORRECTIONS", c:"#EA5A3D", it:1 } ] } ]},
 };

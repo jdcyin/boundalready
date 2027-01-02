@@ -17,6 +17,8 @@
 // Spine designs live in js/app.js under SPINES. A book without one gets a plain coloured spine.
 
 const BOOKS = [
+  {id:"the-wild-geese", title:"The Wild Geese", author:"Mori Ōgai", last:"Mori Ōgai", year:2026, month:12, day:31, country:["Japan"], genre:"Classic", lang:"Japanese", readIn:["English"], format:"paper", onLoan:false, pages:119, color:3, cover:true,
+   reflection:"I like how he tugs between restraint and forthrightness, and tells stories forwards and backwards. He has an uncanny ability to pinpoint the cause of a chain of events.\n\nProse is romantic, emblematic of its time – the late Meiji era – but ultimately not my preferred prose."},
   {id:"como-agua-para-chocolate", title:"Como agua para chocolate", titleEn:"Like Water for Chocolate", author:"Laura Esquivel", last:"Esquivel", year:2026, month:11, day:13, country:["Mexico"], genre:"Magical realism", lang:"Spanish", readIn:["Spanish"], format:"paper", onLoan:false, pages:256, color:1, cover:true,
    reflection:"Hard to get the transitions between \"real\" and \"fantasy\", and a bit over-romantic at times. But this is my first official book in Spanish, so I feel a sense of accomplishment."},
   {id:"brothers", title:"兄弟", titleEn:"Brothers", author:"Yu Hua", last:"Yu Hua", year:2026, month:9, day:null, country:["China"], genre:"Literary", lang:null, readIn:["Chinese"], format:"paper", onLoan:false, pages:640, color:0, cover:true,
